@@ -1,5 +1,5 @@
 timCollectibles = {
-  name = "TimCollectibles_DEV",
+  name = "TimCollectibles",
 
   collectibles = {
     -- Tools --

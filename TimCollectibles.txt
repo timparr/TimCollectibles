@@ -4,7 +4,7 @@
 ; other countries. All rights reserved.
 ; https://account.elderscrollsonline.com/add-on-terms
 
-## Title: |cff0055tim|r's Collectible Keybinds [DEV]
+## Title: |cff0055tim|r's Collectible Keybinds
 ## Description: Add keybindings for Tools, Assistants, Companions, and Mementos. Shameless ripof of tralce's collectibles.
 ## Author: @tim-p
 ## Version: 2026-08-30
